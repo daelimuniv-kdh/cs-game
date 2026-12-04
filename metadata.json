@@ -1,0 +1,6 @@
+{
+  "name": "새벽빛 편의점: 심야 진상 판별 알바",
+  "description": "서류 속 모순을 찾아 승인·거절을 판정하고 시급을 올리는 심야 편의점 서류 검수 웹 게임입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
